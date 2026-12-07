@@ -1,0 +1,6 @@
+[
+	{
+		"name":"test.app",
+		"url_prefix":"/test"
+	}
+]
